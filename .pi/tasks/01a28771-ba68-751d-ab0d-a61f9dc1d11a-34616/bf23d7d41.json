@@ -1,0 +1,31 @@
+{
+  "id": "bf23d7d41",
+  "name": "Kiểm thử giao diện mới",
+  "command": "npm test && npm run build",
+  "description": "Kiểm tra core API và UI tabs/log table, sau đó build gói extension.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a28771-ba68-751d-ab0d-a61f9dc1d11a-34616\\bf23d7d41.output",
+  "cwd": "C:\\Data\\roblox-maker",
+  "startTime": 1797569913870,
+  "endTime": 1797569915291,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 13100,
+  "bytesWritten": 1298,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 120,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\WINDOWS\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

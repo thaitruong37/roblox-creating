@@ -1,0 +1,5 @@
+dist/
+node_modules/
+*.log
+# HAR recordings can contain passwords, cookies and one-time challenge tokens.
+resources/*.har

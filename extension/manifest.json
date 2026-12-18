@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Roblox Signup Lab",
+  "version": "0.2.0",
+  "description": "Đăng ký trong tab Roblox chính thức, xác minh thủ công và theo dõi nhật ký an toàn.",
+  "minimum_chrome_version": "120",
+  "action": { "default_title": "Mở Roblox Signup Lab" },
+  "background": { "service_worker": "background.js" },
+  "host_permissions": ["https://auth.roblox.com/*", "https://apis.roblox.com/*", "https://www.roblox.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.roblox.com/*"],
+      "js": ["official-target.js", "signup-observer.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://www.roblox.com/*"],
+      "js": ["official-target.js", "signup-content.js"],
+      "run_at": "document_start",
+      "world": "ISOLATED"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; connect-src https://auth.roblox.com https://apis.roblox.com; base-uri 'none'"
+  }
+}

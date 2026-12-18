@@ -1,0 +1,31 @@
+{
+  "id": "b423b5669",
+  "name": "Xem thử giao diện",
+  "command": "node --input-type=module -e \"import http from 'node:http'; import fs from 'node:fs/promises'; const allowed=new Set(['index.html','app.js','core.js','style.css']); http.createServer(async(req,res)=>{const name=req.url==='/'?'index.html':req.url.slice(1);if(!allowed.has(name)){res.writeHead(404);res.end();return;}try{res.setHeader('Content-Type',name.endsWith('.js')?'text/javascript':name.endsWith('.css')?'text/css':'text/html');res.end(await fs.readFile('extension/'+name));}catch{res.writeHead(500);res.end();}}).listen(38147,'127.0.0.1',()=>console.log('Preview http://127.0.0.1:38147'));\"",
+  "description": "Máy chủ preview chỉ phục vụ bốn file UI, không phục vụ HAR hoặc dữ liệu workspace.",
+  "status": "killed",
+  "outputPath": ".pi\\tasks\\01a28771-ba68-751d-ab0d-a61f9dc1d11a-34616\\b423b5669.output",
+  "cwd": "C:\\Data\\roblox-maker",
+  "startTime": 1797569511175,
+  "endTime": 1797569628919,
+  "exitCode": 1,
+  "signal": null,
+  "pid": 31144,
+  "bytesWritten": 700,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 600,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\WINDOWS\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

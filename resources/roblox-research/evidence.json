@@ -1,0 +1,82 @@
+{
+  "tool": "Node v26.13.0 built-in fetch + SHA-256",
+  "checkedAt": "2026-12-18T06:43:42.339Z",
+  "harSha256": "e553f343512071292f55c66833d1f9171f65422b8117e08ae8f07155c8a18a6b",
+  "files": [
+    {
+      "name": "CoreUtilities",
+      "url": "https://js.rbxcdn.com/c11860ae9325b054f1f95b3a6af8ff3d98ea2c168c9dc7301eec778d456c1b9e-CoreUtilities.js",
+      "capturedFile": "CoreUtilities.har.js.txt",
+      "capturedSha256": "ee7642d2d59327d4d5909ed382b08a1cedbb2250ce00c1163cf57075cf7b1eb7",
+      "capturedTime": "2026-12-18T04:35:38.657Z"
+    },
+    {
+      "name": "Challenge",
+      "url": "https://js.rbxcdn.com/594475027a591d41f1e35fd64356f67161e5cf39df0648b5aa5c7c5b5d6ae932-Challenge.js",
+      "capturedFile": "Challenge.har.js.txt",
+      "capturedSha256": "21ac7c06d0c1682a446153f0390190825b9b42678e1cdd6cf6107a56e8332139",
+      "capturedTime": "2026-12-18T04:35:38.659Z"
+    },
+    {
+      "name": "ReactLanding",
+      "url": "https://js.rbxcdn.com/e5e3e0123326a025bdf1aac5f5ba22194a0692a0fc462e43dc587c0e0ff2765b-ReactLanding.js",
+      "capturedFile": "ReactLanding.har.js.txt",
+      "capturedSha256": "c09be6fcb94144e6e7cf46a8f1725adac6a3d3a45b8a38ecf68cc1a5e35a0b39",
+      "capturedTime": "2026-12-18T04:35:38.667Z"
+    }
+  ],
+  "results": [
+    {
+      "name": "homepage",
+      "url": "https://www.roblox.com/",
+      "error": "TypeError",
+      "durationMs": 10142
+    },
+    {
+      "name": "auth-metadata",
+      "url": "https://auth.roblox.com/v2/metadata",
+      "status": 200,
+      "size": 405,
+      "sha256": "1fac23c7d5cbf26aae3ed8ffd48dd93007d930b2db77ae1ea8b25ea6f373327a",
+      "durationMs": 605
+    },
+    {
+      "name": "signup-agreements",
+      "url": "https://apis.roblox.com/user-agreements/v1/agreements-resolution-signup/web",
+      "status": 200,
+      "size": 945,
+      "sha256": "e3cf46e34e3c0fe99c9d4a70b20c01dc90a5a2ff54c753e26ddbb144e45a2dd7",
+      "durationMs": 614
+    },
+    {
+      "name": "CoreUtilities",
+      "url": "https://js.rbxcdn.com/c11860ae9325b054f1f95b3a6af8ff3d98ea2c168c9dc7301eec778d456c1b9e-CoreUtilities.js",
+      "status": 200,
+      "size": 927868,
+      "sha256": "ee7642d2d59327d4d5909ed382b08a1cedbb2250ce00c1163cf57075cf7b1eb7",
+      "durationMs": 505,
+      "file": "CoreUtilities.public.js.txt",
+      "matchesCapture": true
+    },
+    {
+      "name": "Challenge",
+      "url": "https://js.rbxcdn.com/594475027a591d41f1e35fd64356f67161e5cf39df0648b5aa5c7c5b5d6ae932-Challenge.js",
+      "status": 200,
+      "size": 913424,
+      "sha256": "21ac7c06d0c1682a446153f0390190825b9b42678e1cdd6cf6107a56e8332139",
+      "durationMs": 538,
+      "file": "Challenge.public.js.txt",
+      "matchesCapture": true
+    },
+    {
+      "name": "ReactLanding",
+      "url": "https://js.rbxcdn.com/e5e3e0123326a025bdf1aac5f5ba22194a0692a0fc462e43dc587c0e0ff2765b-ReactLanding.js",
+      "status": 200,
+      "size": 529895,
+      "sha256": "c09be6fcb94144e6e7cf46a8f1725adac6a3d3a45b8a38ecf68cc1a5e35a0b39",
+      "durationMs": 547,
+      "file": "ReactLanding.public.js.txt",
+      "matchesCapture": true
+    }
+  ]
+}

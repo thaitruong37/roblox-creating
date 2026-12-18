@@ -1,0 +1,31 @@
+{
+  "id": "b226cbd42",
+  "name": "Kiểm thử và đóng gói",
+  "command": "npm test && npm run build",
+  "description": "Chạy mock API tests và kiểm tra/copy gói extension, không gửi request tạo tài khoản thật.",
+  "status": "completed",
+  "outputPath": ".pi\\tasks\\01a28771-ba68-751d-ab0d-a61f9dc1d11a-34616\\b226cbd42.output",
+  "cwd": "C:\\Data\\roblox-maker",
+  "startTime": 1797569466614,
+  "endTime": 1797569468130,
+  "exitCode": 0,
+  "signal": null,
+  "pid": 37840,
+  "bytesWritten": 1201,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 120,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\WINDOWS\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

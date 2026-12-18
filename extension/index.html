@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roblox Signup Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="app-header">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">R</span><div><h1>Roblox Signup Lab</h1><p>Tạo tài khoản · Trang Roblox chính thức</p></div></div>
+    <span class="badge">Bản thử nghiệm</span>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Chức năng">
+    <button id="tab-create" type="button" role="tab" aria-selected="true" aria-controls="panel-create" tabindex="0">Tạo tài khoản</button>
+    <button id="tab-logs" type="button" role="tab" aria-selected="false" aria-controls="panel-logs" tabindex="-1">Nhật ký <span id="log-count" class="count">0</span></button>
+  </div>
+
+  <div id="status-box" class="status-box" data-state="idle">
+    <span class="status-dot" aria-hidden="true"></span>
+    <p id="status" role="status" aria-live="polite">Sẵn sàng.</p>
+    <button id="cancel" type="button" class="button danger small" disabled>Dừng</button>
+  </div>
+
+  <section id="panel-create" class="panel" role="tabpanel" aria-labelledby="tab-create" tabindex="0">
+    <div class="panel-heading"><div><h2>Thông tin tài khoản</h2><p>Tool mở Roblox, điền form và theo dõi kết quả.</p></div></div>
+    <form id="signup-form">
+      <fieldset id="fields">
+        <div class="form-grid">
+          <div class="field"><label for="username">Tên người dùng</label><input id="username" name="username" minlength="3" maxlength="20" pattern="[A-Za-z0-9_]{3,20}" autocomplete="off" placeholder="Tên tài khoản" aria-describedby="username-hint" required><small id="username-hint">3–20 ký tự: chữ, số hoặc _</small></div>
+          <div class="field"><label for="password">Mật khẩu</label><input id="password" name="password" type="password" minlength="8" autocomplete="new-password" placeholder="Ít nhất 8 ký tự" required></div>
+          <div class="field"><label for="birthday">Ngày sinh</label><input id="birthday" name="birthday" type="date" min="1900-01-01" required></div>
+          <div class="field"><label for="gender">Giới tính <span class="optional">· Tùy chọn</span></label><select id="gender" name="gender"><option value="1">Không cung cấp</option><option value="2">Nam</option><option value="3">Nữ</option></select></div>
+        </div>
+
+        <div class="agreements-card">
+          <div class="agreements-heading"><h3>Điều khoản Roblox</h3><button id="load-agreements" type="button" class="button secondary small">Tải điều khoản</button></div>
+          <div id="agreements"><p class="empty-agreements">Chưa tải điều khoản.</p></div>
+          <label class="check"><input id="consent" type="checkbox" required disabled><span>Tôi đã đọc và đồng ý điều khoản, có sự cho phép cần thiết để tạo tài khoản.</span></label>
+        </div>
+        <div class="form-actions"><span class="privacy-note">Mật khẩu không được lưu.</span><button id="submit" type="submit" class="button primary" disabled>Mở Roblox và đăng ký</button></div>
+      </fieldset>
+    </form>
+    <footer class="panel-footer"><span>Gặp CAPTCHA: hoàn tất trong tab Roblox. Không tự giải.</span><a href="https://www.roblox.com/" target="_blank" rel="noopener noreferrer" title="Mở trang Roblox riêng; tab đang được tool theo dõi sẽ được mở khi bấm đăng ký">Mở Roblox ↗</a></footer>
+  </section>
+
+  <section id="panel-logs" class="panel" role="tabpanel" aria-labelledby="tab-logs" tabindex="0" hidden>
+    <div class="panel-heading log-heading"><div><h2>Nhật ký hoạt động</h2><p>Tối đa 500 dòng · Không ghi mật khẩu, cookie hoặc token.</p></div><div class="log-actions"><button id="export" type="button" class="button secondary small">Xuất JSON</button><button id="clear" type="button" class="button secondary small">Xóa log</button></div></div>
+    <div id="log-scroll" class="log-scroll" tabindex="0" role="region" aria-label="Nhật ký chẩn đoán">
+      <table><caption class="sr-only">Các bước gọi API và kết quả</caption><thead><tr><th scope="col">Thời gian</th><th scope="col">Sự kiện</th><th scope="col">Bước</th><th scope="col">Kết quả</th><th scope="col" class="numeric">Thời gian xử lý</th></tr></thead><tbody id="logs"></tbody></table>
+      <div id="log-empty" class="log-empty"><span aria-hidden="true">≡</span><h3>Chưa có hoạt động</h3><p>Nhật ký sẽ xuất hiện khi anh bắt đầu thao tác.</p></div>
+    </div>
+    <footer class="panel-footer"><span>Log chỉ lưu trong tab này.</span><span>Đóng hoặc tải lại trang sẽ xóa log.</span></footer>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

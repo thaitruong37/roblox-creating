@@ -1,0 +1,31 @@
+{
+  "id": "b60929dbf",
+  "name": "Preview giao diện sáng",
+  "command": "node --input-type=module -e \"import http from 'node:http'; import fs from 'node:fs/promises'; const allowed=new Set(['index.html','app.js','core.js','style.css']); http.createServer(async(req,res)=>{const name=req.url==='/'?'index.html':req.url.slice(1);if(!allowed.has(name)){res.writeHead(404);res.end();return;}try{res.setHeader('Content-Type',name.endsWith('.js')?'text/javascript':name.endsWith('.css')?'text/css':'text/html');res.end(await fs.readFile('extension/'+name));}catch{res.writeHead(500);res.end();}}).listen(38147,'127.0.0.1',()=>console.log('Preview http://127.0.0.1:38147'));\"",
+  "description": "Preview chỉ phục vụ file UI cho smoke test, không phục vụ HAR.",
+  "status": "killed",
+  "outputPath": ".pi\\tasks\\01a28771-ba68-751d-ab0d-a61f9dc1d11a-34616\\b60929dbf.output",
+  "cwd": "C:\\Data\\roblox-maker",
+  "startTime": 1797569924400,
+  "endTime": 1797570053731,
+  "exitCode": 1,
+  "signal": null,
+  "pid": 27672,
+  "bytesWritten": 700,
+  "isAgent": false,
+  "surviveReload": false,
+  "notified": true,
+  "notifyOnCompletion": true,
+  "triggerOnCompletion": true,
+  "timeoutSeconds": 600,
+  "shellPolicy": {
+    "policy": "cmd",
+    "executable": "C:\\WINDOWS\\system32\\cmd.exe",
+    "argvPrefix": [
+      "/d",
+      "/s",
+      "/c"
+    ],
+    "dialect": "cmd"
+  }
+}

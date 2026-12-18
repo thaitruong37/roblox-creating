@@ -1,0 +1,31 @@
+
+> roblox-signup-lab@0.1.0 test
+> node --test tests/*.test.js
+
+✔ valid input, leap dates, future date and required consent (3.8742ms)
+✔ fresh SAI signature verifies with exported public key (14.6522ms)
+✔ full mocked flow sends validated data and uses a strict success gate (25.3937ms)
+✔ CAPTCHA/challenge stops without retrying or logging challenge secrets (2.3621ms)
+✔ CSRF retry is bounded and only retries the current POST (2.1875ms)
+✔ repeated CSRF failure stops after two attempts (0.3926ms)
+✔ 429 is not automatically retried (0.2593ms)
+✔ network error is sanitized (0.3371ms)
+✔ invalid JSON and unknown successful signup response are not success (4.279ms)
+✔ server validation rejection prevents signup (0.5656ms)
+✔ agreements loaded from API and untrusted display URL rejected (0.5051ms)
+✔ cancelled operation logs cancellation without raw errors (0.383ms)
+✔ log drops raw data and retains only last 500 entries (1.3501ms)
+✔ two-tab UI keeps form state, renders safe logs and supports keyboard navigation (63.1253ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 197.2125
+
+> roblox-signup-lab@0.1.0 build
+> node scripts/build.js
+
+Built 6 files into dist/ (no dependencies, no HAR/credentials included).
